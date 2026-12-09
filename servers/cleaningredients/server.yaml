@@ -1,0 +1,19 @@
+name: cleaningredients
+type: remote
+meta:
+  category: data-analytics
+  tags:
+    - supplements
+    - botanical-extracts
+    - supply-chain
+    - procurement
+    - remote
+about:
+  title: CleanIngredients
+  description: "Public-evidence botanical extract sourcing directory for dietary supplement buyers: search 16 botanical markets, inspect supplier research and evidence coverage, calculate landed cost and cost per active gram, and draft RFQ briefs. Read-only, no API key required."
+  icon: https://cleaningredients.co/cleaningredients-logo.png
+remote:
+  transport_type: streamable-http
+  url: https://cleaningredients.co/api/mcp
+source:
+  project: https://github.com/burmanharry/cleaningredients-mcp
